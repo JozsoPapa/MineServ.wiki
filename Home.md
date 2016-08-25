@@ -1,14 +1,14 @@
 ## JozsóPapa Minecraft Szerver
 Az eddigi legfontosabb bejegyzések, ez az oldal később bővül!
 
-**AntiBotUltra Reborn** - https://www.spigotmc.org/resources/antibot-ultra-reborn.22933/ - GNU GPL 3<br />
-**AntiJoinBot** - https://dev.bukkit.org/bukkit-plugins/easy-anti-join-bot-proxie/ - GNU GPL 3<br />
-**AuthMe Reloaded** - https://dev.bukkit.org/bukkit-plugins/authme-reloaded/ - GNU GPL 3<br />
-**CCLogger** - https://dev.bukkit.org/bukkit-plugins/cclogger/ - GNU GPL 3<br />
-**ClearChat** - https://www.spigotmc.org/resources/clearchat-2-0-10-000-downloads.3031/ - ???<br />
-**ClearLagg** - https://dev.bukkit.org/bukkit-plugins/clearlagg/ - All Rights Reserved<br />
-**CoreProtect** - https://dev.bukkit.org/bukkit-plugins/coreprotect/ - All Rights Reserved<br />
-**CreeperHeal** - https://dev.bukkit.org/bukkit-plugins/creeperheal-nitnelave/ - Free with credit or approval<br />
+**AntiBotUltra Reborn** - https://www.spigotmc.org/resources/antibot-ultra-reborn.22933/<br />
+**AntiJoinBot** - https://dev.bukkit.org/bukkit-plugins/easy-anti-join-bot-proxie/<br />
+**AuthMe Reloaded** - https://dev.bukkit.org/bukkit-plugins/authme-reloaded/<br />
+**CCLogger** - https://dev.bukkit.org/bukkit-plugins/cclogger/<br />
+**ClearChat** - https://www.spigotmc.org/resources/clearchat-2-0-10-000-downloads.3031/<br />
+**ClearLagg** - https://dev.bukkit.org/bukkit-plugins/clearlagg/<br />
+**CoreProtect** - https://dev.bukkit.org/bukkit-plugins/coreprotect/<br />
+**CreeperHeal** - https://dev.bukkit.org/bukkit-plugins/creeperheal-nitnelave/<br />
 **EasyWarp** - https://dev.bukkit.org/bukkit-plugins/easy-warp/<br />
 **EssentialsX** - https://www.spigotmc.org/resources/essentialsx.9089/<br />
 **farmprotect** - https://dev.bukkit.org/bukkit-plugins/farmprotect/files/<br />
