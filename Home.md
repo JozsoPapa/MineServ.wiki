@@ -33,7 +33,7 @@ Az eddigi legfontosabb bejegyzések, ez az oldal később bővül!
 ### Az Addon-ok listája, működéssel kiegészítve:### <br />
 ---
 01.) ***AntiBot/AntiBotUltra***: A bot hackelés ellen<br />
-02.) ***AuthMe Reloaded***: A regisztrációs rendszer miatt<br />
+02.) <strike>***AuthMe Reloaded***: A regisztrációs rendszer miatt</strike><br /> 
 03.) ***CCLogger***: Hogy minden parancsot vissza lehessen nézni<br />
 04.) ***ChatClear***: Ha valaki olyat írna amit nem kellene<br />
 05.) ***ClearLag***: Az item törlő hogy kevesebb lagg legyen<br />
