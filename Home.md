@@ -1,5 +1,5 @@
 ## JozsóPapa Minecraft Szerver
-Main plugin list. Plugin names are conforming the following name-convention: <name>-<version>-b<build number>. **Example:** AuthMe-5.2-b1293.jar
+Main plugin list. Plugin names are conforming the following name-convention: "<name>-<version>-b<build number>". **Example:** AuthMe-5.2-b1293.jar
 
 **AntiBotUltra Reborn** - https://www.spigotmc.org/resources/antibot-ultra-reborn.22933/<br />
 **AntiJoinBot** - https://dev.bukkit.org/bukkit-plugins/easy-anti-join-bot-proxie/<br />
