@@ -39,4 +39,5 @@ The following are the permission nodes that are currently supported by the lates
 - **authme.player.seeownaccounts** – Permission to use to see own other accounts.
 - **authme.player.unregister** – Command permission to unregister.
 - **authme.vip** – Permission node to identify VIP users.
+
 ---
