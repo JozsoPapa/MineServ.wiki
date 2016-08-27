@@ -1,4 +1,5 @@
-Download link: https://dev.bukkit.org/bukkit-plugins/authme-reloaded/
+**Homepage:** https://dev.bukkit.org/bukkit-plugins/authme-reloaded/
+**Development build:** http://ci.xephi.fr/job/AuthMeReloaded/1293/
 
 ---
 # AuthMe Permission Nodes
