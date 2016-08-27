@@ -1,5 +1,5 @@
 ## JozsóPapa Minecraft Szerver
-Main plugin list. Plugin names are conforming the following name-convention: <code><nowiki><name>-<version>-b<build number></nowiki></code>. **Example:** AuthMe-5.2-b1293.jar
+Main plugin list. Plugin names are conforming the following name-convention: <code><pre><nowiki>[name]-[version]-b[build number]</nowiki></pre></code> **Example:** <code>AuthMe-5.2-b1293.jar</code>
 
 **AntiBotUltra Reborn** - https://www.spigotmc.org/resources/antibot-ultra-reborn.22933/<br />
 **AntiJoinBot** - https://dev.bukkit.org/bukkit-plugins/easy-anti-join-bot-proxie/<br />
@@ -30,7 +30,7 @@ Main plugin list. Plugin names are conforming the following name-convention: <co
 **WorldEdit** - https://dev.bukkit.org/bukkit-plugins/worldedit/files/64-world-edit-6-1-3-up-to-mc-1-10/<br />
 **Warp-Portals** - https://dev.bukkit.org/bukkit-plugins/warp-portals/files/<br />
 **Vault** - https://dev.bukkit.org/bukkit-plugins/vault/files/<br />
-### Az Addon-ok listája, működéssel kiegészítve:### <br />
+### List of addons listed with functionality:<br />
 ---
 01.) ***AntiBot/AntiBotUltra***: A bot hackelés ellen<br />
 02.) <strike>***AuthMe Reloaded***: A regisztrációs rendszer miatt</strike><br /> 
