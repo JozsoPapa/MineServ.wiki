@@ -1,4 +1,4 @@
-**Homepage:** https://dev.bukkit.org/bukkit-plugins/authme-reloaded/
+**Homepage:** https://dev.bukkit.org/bukkit-plugins/authme-reloaded/<br />
 **Development build:** http://ci.xephi.fr/job/AuthMeReloaded/1293/
 
 ---
