@@ -24,6 +24,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 **multiverse-core** - https://dev.bukkit.org/bukkit-plugins/multiverse-core/files/<br />
 **MyPet 2.2.5** - https://www.spigotmc.org/resources/mypet.12725/update?update=108058<br />
 **nocheatplus** - https://dev.bukkit.org/bukkit-plugins/nocheatplus/files/<br />
+**[[ProtocolLib|ProtocolLib]]** - Neccessary for AuthMe - Version: **4.1**, build: **#320**<br />
 **serversigns** - https://dev.bukkit.org/bukkit-plugins/serversigns/files/<br />
 **smileychat** - https://dev.bukkit.org/bukkit-plugins/smileychat/files/<br />
 **WorldGuard** - https://dev.bukkit.org/bukkit-plugins/worldguard/files/<br />
