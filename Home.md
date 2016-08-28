@@ -3,7 +3,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 
 **AntiBotUltra Reborn** - https://www.spigotmc.org/resources/antibot-ultra-reborn.22933/<br />
 **AntiJoinBot** - https://dev.bukkit.org/bukkit-plugins/easy-anti-join-bot-proxie/<br />
-**[[AuthMe Reloaded|AuthMe Reloaded]]** - Registration system<br />
+**[[AuthMe Reloaded|AuthMe Reloaded]]** - Registration system - Actual used version: **5.2**, build: **#1293**<br />
 **CCLogger** - https://dev.bukkit.org/bukkit-plugins/cclogger/<br />
 **ClearChat** - https://www.spigotmc.org/resources/clearchat-2-0-10-000-downloads.3031/<br />
 **ClearLagg** - https://dev.bukkit.org/bukkit-plugins/clearlagg/<br />
