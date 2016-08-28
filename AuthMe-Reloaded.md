@@ -117,5 +117,47 @@ brackets; optional arguments are enclosed in square brackets (`[ ]`).
   <br />Requires `authme.player.captcha`
 - **/captcha help** [query]: View detailed help for /captcha commands.
 
-
 ---
+
+## AuthMe E-mail recovery system configuration
+```yaml
+#Put your EMAIL's informations here :
+Email:
+    # Email SMTP server host
+    mailSMTP: smtp.gmail.com
+    # Email SMTP server port
+    mailPort: 465
+    # Email account that send the mail
+    mailAccount: ''
+    # Email account password
+    mailPassword: ''
+    # Custom SenderName, that replace the mailAccount name in the email
+    mailSenderName: ''
+    # Random password length
+    RecoveryPasswordLength: 8
+    # Email subject of password get
+    mailSubject: 'Your new AuthMe Password'
+    # Like maxRegPerIp but with email
+    maxRegPerEmail: 1
+    # Recall players to add an email?
+    recallPlayers: false
+    # Delay in minute for the recall scheduler
+    delayRecall: 5
+    # Blacklist these domains for emails
+    emailBlacklisted:
+    - 10minutemail.com
+    # WhiteList only these domains for emails
+    emailWhitelisted: []
+    # Do we need to send new password draw in an image?
+    generateImage: false
+    # The email OAuth 2 token (leave empty if not used)
+    emailOauth2Token: ''
+```
+If you want to customize the recovery email content: https://github.com/AuthMe/AuthMeReloaded/blob/master/src/main/resources/email.html<br />
+<br />
+That's all !<br />
+<br />
+Your player can now use the command:
+<pre>```/email recovery <his@email.com>```</pre><br />
+Or add an email with:
+<pre>```/email add <mail> <confirmMail>```</pre><br />
