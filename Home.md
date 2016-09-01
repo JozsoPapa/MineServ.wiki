@@ -1,4 +1,11 @@
 ## JozsóPapa Minecraft Szerver
+
+###Update cycle:
+Every second week. (Beginning the first **open** session) See [[the To-Do|ToDo]] about the next steps regarding the update.
+
+--
+
+###List of plugins used:
 This is the list of all used plugins. Plugin names are conforming the following name-convention: <code><pre><nowiki>[name]-[version]-b[build number]</nowiki></pre></code> **Example:** <code>AuthMe-5.2-b1293.jar</code>
 
 **AntiBotUltra Reborn** - https://www.spigotmc.org/resources/antibot-ultra-reborn.22933/<br />
@@ -32,7 +39,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 **Warp-Portals** - https://dev.bukkit.org/bukkit-plugins/warp-portals/files/<br />
 **Vault** - https://dev.bukkit.org/bukkit-plugins/vault/files/<br />
 ### List of addons listed with functionality:<br />
----
+--
 01.) ***AntiBot/AntiBotUltra***: A bot hackelés ellen<br />
 02.) <strike>***AuthMe Reloaded***: A regisztrációs rendszer miatt</strike><br /> 
 03.) ***CCLogger***: Hogy minden parancsot vissza lehessen nézni<br />
