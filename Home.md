@@ -13,7 +13,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 **AntiBotUltra Reborn** | https://www.spigotmc.org/resources/antibot-ultra-reborn.22933/ | TBD | TBD |
 **AntiJoinBot** | https://dev.bukkit.org/bukkit-plugins/easy-anti-join-bot-proxie/ | TBD | TBD |
 **[[AuthMe Reloaded|AuthMe Reloaded]]** | Registration system | **5.2** | **#1360** |
-**[[CCLogger|CCLogger]]** | Log of all used commands | **4.0.2** | N/A |
+<strike>**[[CCLogger|CCLogger]]**</strike> | <strike>Log of all used commands</strike> | <strike>**4.0.2**</strike> | <strike>N/A</strike> |
 **ClearChat** | https://www.spigotmc.org/resources/clearchat-2-0-10-000-downloads.3031/ | TBD | TBD |
 **ClearLagg** | https://dev.bukkit.org/bukkit-plugins/clearlagg/ | TBD | TBD |
 **CoreProtect** | https://dev.bukkit.org/bukkit-plugins/coreprotect/ | TBD | TBD |
@@ -43,27 +43,25 @@ This is the list of all used plugins. Plugin names are conforming the following 
 ### List of addons listed with functionality:<br />
 --
 01.) ***AntiBot/AntiBotUltra***: A bot hackelés ellen<br />
-02.) <strike>***AuthMe Reloaded***: A regisztrációs rendszer miatt</strike><br /> 
-03.) <strike>***CCLogger***: Hogy minden parancsot vissza lehessen nézni</strike><br />
-04.) ***ChatClear***: Ha valaki olyat írna amit nem kellene<br />
-05.) ***ClearLag***: Az item törlő hogy kevesebb lagg legyen<br />
-06.) ***CoreProtect***: Ha valaki valamit tönkre tenne akkor vissza lehet rakni vele<br />
-07.) ***CreeperHeal***: Ha TNT/creeper robban akkor a helye vissza épül<br />
-08.) ***EssentialsX***: Chat,GeoIP,Spawn,Groupmanager<br />
-09.) ***FarmProtect***: Ha van survival a veteményest ne tudják kitaposni<br />
-10.) ***Holographicdisplays***: A levegő HD írások miatt<br />
-11.) ***iZone***: A játékosoknak a levédési lehetőséget add<br />
-12.) ***Jobs***: A munka vállalás miatt<br />
-13.) ***KillerMoney***: Ha ölünk egy mobot akkor pénzt add<br />
-14.) ***KitAdder***: A kitek létre hozzása miatt<br />
-15.) ***LWC***: A játékosoknak a láda levédésének lehetősgét adja meg<br />
-16.) ***MineMarket-Universal***: A webshop és a szerver össze kötése miatt<br />
-17.) ***MOTDColor***: A szerver MOTD miatt<br />
-18.) ***MyPet***: Hogy a Játékosoknak legyen házi állatuk<br />
-19.) ***Multiverse-Core***: Világok generálása, betöltése<br />
-20.) ***NoCheatPlus***: A heckerek elleni védelem<br />
-21.) ***PlugMan***: Pluginokat lehet vele betölteni, kikapcsolni, bekapcsolni<br />
-22.) ***TreeAssist***: A fa kiütés miatt<br />
-23.) ***Vault***: A EssentialsX-nek kell a pénz miatt<br />
-24.) ***WorldEdit***: Azt építéshez<br />
-25.) ***WorldGuard***: A építmények levédése miatt
+02.) ***ChatClear***: Ha valaki olyat írna amit nem kellene<br />
+03.) ***ClearLag***: Az item törlő hogy kevesebb lagg legyen<br />
+04.) ***CoreProtect***: Ha valaki valamit tönkre tenne akkor vissza lehet rakni vele<br />
+05.) ***CreeperHeal***: Ha TNT/creeper robban akkor a helye vissza épül<br />
+06.) ***EssentialsX***: Chat,GeoIP,Spawn,Groupmanager<br />
+07.) ***FarmProtect***: Ha van survival a veteményest ne tudják kitaposni<br />
+08.) ***Holographicdisplays***: A levegő HD írások miatt<br />
+09.) ***iZone***: A játékosoknak a levédési lehetőséget add<br />
+10.) ***Jobs***: A munka vállalás miatt<br />
+11.) ***KillerMoney***: Ha ölünk egy mobot akkor pénzt add<br />
+12.) ***KitAdder***: A kitek létre hozzása miatt<br />
+13.) ***LWC***: A játékosoknak a láda levédésének lehetősgét adja meg<br />
+14.) ***MineMarket-Universal***: A webshop és a szerver össze kötése miatt<br />
+15.) ***MOTDColor***: A szerver MOTD miatt<br />
+16.) ***MyPet***: Hogy a Játékosoknak legyen házi állatuk<br />
+17.) ***Multiverse-Core***: Világok generálása, betöltése<br />
+18.) ***NoCheatPlus***: A heckerek elleni védelem<br />
+19.) ***PlugMan***: Pluginokat lehet vele betölteni, kikapcsolni, bekapcsolni<br />
+20.) ***TreeAssist***: A fa kiütés miatt<br />
+21.) ***Vault***: A EssentialsX-nek kell a pénz miatt<br />
+22.) ***WorldEdit***: Azt építéshez<br />
+23.) ***WorldGuard***: A építmények levédése miatt
