@@ -3,7 +3,7 @@
 
 --
 MOTDColor, change and colorize your MOTD in client server list.<br />
-MOTDColor let you change your MOTD (Client Server List), in the same format that minecraft handle in chat. The MOTD replaces also the MOTD provided by server.properties through Spigot.<br />
+MOTDColor let you change your MOTD (Client Server List), in the same format that minecraft handle in chat. The plugin replaces also the MOTD provided by server.properties through Spigot.<br />
 
 ###Commands:
 <code>/motdc &4&lYour &3&lEpic &8&lMotd</code><br />
