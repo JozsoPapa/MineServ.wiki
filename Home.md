@@ -29,7 +29,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 **Kitadder** | https://dev.bukkit.org/bukkit-plugins/kitadder/files/10-kit-adder-jar-v2-3/ | TBD | TBD |
 **LWC** | https://dev.bukkit.org/bukkit-plugins/lwc/files/?sort=name | TBD | TBD |
 **MineMarket** | https://github.com/vngplanet/MineMarket | TBD | TBD |
-**MOTDcolor** | https://dev.bukkit.org/bukkit-plugins/motdcolor/files/?sort=name | TBD | TBD |
+**[[MOTDcolor|MOTDcolor]]** | To have a nice MOTD display text | **0.5** | N/A |
 **Multiverse-Core** | https://dev.bukkit.org/bukkit-plugins/multiverse-core/files/ | TBD | TBD |
 **MyPet 2.2.5** | https://www.spigotmc.org/resources/mypet.12725/update?update=108058 | TBD | TBD |
 **NoCheatPlus** | https://dev.bukkit.org/bukkit-plugins/nocheatplus/files/ | TBD | TBD |
@@ -56,12 +56,11 @@ This is the list of all used plugins. Plugin names are conforming the following 
 12.) ***KitAdder***: A kitek létre hozzása miatt<br />
 13.) ***LWC***: A játékosoknak a láda levédésének lehetősgét adja meg<br />
 14.) ***MineMarket-Universal***: A webshop és a szerver össze kötése miatt<br />
-15.) ***MOTDColor***: A szerver MOTD miatt<br />
-16.) ***MyPet***: Hogy a Játékosoknak legyen házi állatuk<br />
-17.) ***Multiverse-Core***: Világok generálása, betöltése<br />
-18.) ***NoCheatPlus***: A heckerek elleni védelem<br />
-19.) ***PlugMan***: Pluginokat lehet vele betölteni, kikapcsolni, bekapcsolni<br />
-20.) ***TreeAssist***: A fa kiütés miatt<br />
-21.) ***Vault***: A EssentialsX-nek kell a pénz miatt<br />
-22.) ***WorldEdit***: Azt építéshez<br />
-23.) ***WorldGuard***: A építmények levédése miatt
+15.) ***MyPet***: Hogy a Játékosoknak legyen házi állatuk<br />
+16.) ***Multiverse-Core***: Világok generálása, betöltése<br />
+17.) ***NoCheatPlus***: A heckerek elleni védelem<br />
+18.) ***PlugMan***: Pluginokat lehet vele betölteni, kikapcsolni, bekapcsolni<br />
+19.) ***TreeAssist***: A fa kiütés miatt<br />
+20.) ***Vault***: A EssentialsX-nek kell a pénz miatt<br />
+21.) ***WorldEdit***: Azt építéshez<br />
+22.) ***WorldGuard***: A építmények levédése miatt
