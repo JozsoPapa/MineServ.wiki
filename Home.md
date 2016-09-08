@@ -13,7 +13,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 **AntiBotUltra Reborn** | https://www.spigotmc.org/resources/antibot-ultra-reborn.22933/ | TBD | TBD |
 **AntiJoinBot** | https://dev.bukkit.org/bukkit-plugins/easy-anti-join-bot-proxie/ | TBD | TBD |
 **[[AuthMe Reloaded|AuthMe Reloaded]]** | Registration system | **5.2** | **#1360** |
-<strike>**[[CCLogger|CCLogger]]**</strike> | <strike>Log of all used commands</strike> | <strike>**4.0.2**</strike> | <strike>N/A</strike> |
+<strike>**[[CCLogger|CCLogger]]**</strike> | <strike>Log of all used commands</strike> | <strike>**4.0.2**</strike> | <strike>**0***</strike> |
 **ClearChat** | https://www.spigotmc.org/resources/clearchat-2-0-10-000-downloads.3031/ | TBD | TBD |
 **ClearLagg** | https://dev.bukkit.org/bukkit-plugins/clearlagg/ | TBD | TBD |
 **CoreProtect** | https://dev.bukkit.org/bukkit-plugins/coreprotect/ | TBD | TBD |
@@ -29,7 +29,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 **Kitadder** | https://dev.bukkit.org/bukkit-plugins/kitadder/files/10-kit-adder-jar-v2-3/ | TBD | TBD |
 **LWC** | https://dev.bukkit.org/bukkit-plugins/lwc/files/?sort=name | TBD | TBD |
 **MineMarket** | https://github.com/vngplanet/MineMarket | TBD | TBD |
-**[[MOTDcolor|MOTDcolor]]** | To have a nice MOTD display text | **0.5** | N/A |
+**[[MOTDcolor|MOTDcolor]]** | To have a nice MOTD display text | **0.5** | **0** |
 **Multiverse-Core** | https://dev.bukkit.org/bukkit-plugins/multiverse-core/files/ | TBD | TBD |
 **MyPet 2.2.5** | https://www.spigotmc.org/resources/mypet.12725/update?update=108058 | TBD | TBD |
 **NoCheatPlus** | https://dev.bukkit.org/bukkit-plugins/nocheatplus/files/ | TBD | TBD |
