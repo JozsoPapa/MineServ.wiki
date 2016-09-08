@@ -44,7 +44,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 --
 01.) ***AntiBot/AntiBotUltra***: A bot hackelés ellen<br />
 02.) <strike>***AuthMe Reloaded***: A regisztrációs rendszer miatt</strike><br /> 
-03.) ***CCLogger***: Hogy minden parancsot vissza lehessen nézni<br />
+03.) <strike>***CCLogger***: Hogy minden parancsot vissza lehessen nézni</strike><br />
 04.) ***ChatClear***: Ha valaki olyat írna amit nem kellene<br />
 05.) ***ClearLag***: Az item törlő hogy kevesebb lagg legyen<br />
 06.) ***CoreProtect***: Ha valaki valamit tönkre tenne akkor vissza lehet rakni vele<br />
