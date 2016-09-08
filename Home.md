@@ -34,9 +34,9 @@ This is the list of all used plugins. Plugin names are conforming the following 
 **MyPet 2.2.5** | https://www.spigotmc.org/resources/mypet.12725/update?update=108058 | TBD | TBD |
 **NoCheatPlus** | https://dev.bukkit.org/bukkit-plugins/nocheatplus/files/ | TBD | TBD |
 **[[ProtocolLib|ProtocolLib]]** | Neccessary for AuthMe | **4.1** | **#320** |
-**Serversigns** | https://dev.bukkit.org/bukkit-plugins/serversigns/files/ | TBD | TBD |
-**Smileychat** | https://dev.bukkit.org/bukkit-plugins/smileychat/files/ | TBD | TBD |
-**WorldGuard** | https://dev.bukkit.org/bukkit-plugins/worldguard/files/ | TBD | TBD |
+**Serversigns** | https://dev.bukkit.org/bukkit-plugins/serversigns/ | TBD | TBD |
+**Smileychat** | https://dev.bukkit.org/bukkit-plugins/smileychat/ | TBD | TBD |
+**WorldGuard** | https://dev.bukkit.org/bukkit-plugins/worldguard/ | TBD | TBD |
 **WorldEdit** | https://dev.bukkit.org/bukkit-plugins/worldedit/files/64-world-edit-6-1-3-up-to-mc-1-10/ | TBD | TBD |
 **Warp-Portals** | https://dev.bukkit.org/bukkit-plugins/warp-portals/files/ | TBD | TBD |
 **Vault** | https://dev.bukkit.org/bukkit-plugins/vault/files/ | TBD | TBD |
