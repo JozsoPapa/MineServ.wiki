@@ -1,7 +1,10 @@
-##Plugins which need investigation for usage:
-1.) **[[AuthMe Reloaded|AuthMe Reloaded]]** - Reason: Investigation for using the E-mail recovery system. Also check antibot settings within, also check `GroupOptions` within config.yml<br />
-- The help messages should be also translated for this plugin.<br />
-2.) **ClearLagg** - Reason: Might be working on the same problem using either a common (CraftBukkit) API or separated ones from Spigot/CraftBukkit API.
+##Plugins which need investigation for usage:<br />
+1.) **[[AuthMe Reloaded|AuthMe Reloaded]]**
+* Investigation for using the E-mail recovery system. Also check antibot settings within, also check `GroupOptions` within config.yml
+* The help messages should be also translated for this plugin.
+
+2.) **ClearLagg**
+* Check if the plugin is working on the same problem using either a common (CraftBukkit) API or separated ones from Spigot/CraftBukkit API.
 
 --
 ##Update cycle related to-do:
