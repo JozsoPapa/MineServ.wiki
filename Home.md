@@ -35,6 +35,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 **NoCheatPlus** | https://dev.bukkit.org/bukkit-plugins/nocheatplus/files/ | TBD | TBD |
 **[[ProtocolLib|ProtocolLib]]** | Neccessary for AuthMe | **4.1** | **#320** |
 **Serversigns** | https://dev.bukkit.org/bukkit-plugins/serversigns/ | TBD | TBD |
+**[[SkinRestorer|SkinRestorer]]** | For restoring and changing skins | **12.7** | **#3** |
 **Smileychat** | https://dev.bukkit.org/bukkit-plugins/smileychat/ | TBD | TBD |
 **WorldGuard** | https://dev.bukkit.org/bukkit-plugins/worldguard/ | TBD | TBD |
 **WorldEdit** | https://dev.bukkit.org/bukkit-plugins/worldedit/files/64-world-edit-6-1-3-up-to-mc-1-10/ | TBD | TBD |
