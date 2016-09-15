@@ -12,7 +12,7 @@ This is the list of all used plugins. Plugin names are conforming the following 
 ----|----|---:|---:|
 **AntiBotUltra Reborn** | https://www.spigotmc.org/resources/antibot-ultra-reborn.22933/ | TBD | TBD |
 **AntiJoinBot** | https://dev.bukkit.org/bukkit-plugins/easy-anti-join-bot-proxie/ | TBD | TBD |
-**[[AuthMe Reloaded|AuthMe Reloaded]]** | Registration system | **5.2** | **#1360** |
+**[[AuthMe Reloaded|AuthMe Reloaded]]** | Registration system | **5.2** | **#1366** |
 <strike>**[[CCLogger|CCLogger]]**</strike> | <strike>Log of all used commands</strike> | <strike>**4.0.2**</strike> | <strike>**#0**</strike> |
 **ClearChat** | https://www.spigotmc.org/resources/clearchat-2-0-10-000-downloads.3031/ | TBD | TBD |
 **ClearLagg** | https://dev.bukkit.org/bukkit-plugins/clearlagg/ | TBD | TBD |
@@ -33,9 +33,9 @@ This is the list of all used plugins. Plugin names are conforming the following 
 **Multiverse-Core** | https://dev.bukkit.org/bukkit-plugins/multiverse-core/files/ | TBD | TBD |
 **MyPet 2.2.5** | https://www.spigotmc.org/resources/mypet.12725/update?update=108058 | TBD | TBD |
 **NoCheatPlus** | https://dev.bukkit.org/bukkit-plugins/nocheatplus/files/ | TBD | TBD |
-**[[ProtocolLib|ProtocolLib]]** | Neccessary for AuthMe | **4.1** | **#320** |
+**[[ProtocolLib|ProtocolLib]]** | Neccessary for AuthMe | **4.1** | **#323** |
 **Serversigns** | https://dev.bukkit.org/bukkit-plugins/serversigns/ | TBD | TBD |
-**[[SkinRestorer|SkinRestorer]]** | For restoring and changing skins | **12.7** | **#3** |
+**[[SkinRestorer|SkinRestorer]]** | For restoring and changing skins | **12.7** | **#4** |
 **Smileychat** | https://dev.bukkit.org/bukkit-plugins/smileychat/ | TBD | TBD |
 **WorldGuard** | https://dev.bukkit.org/bukkit-plugins/worldguard/ | TBD | TBD |
 **WorldEdit** | https://dev.bukkit.org/bukkit-plugins/worldedit/files/64-world-edit-6-1-3-up-to-mc-1-10/ | TBD | TBD |
