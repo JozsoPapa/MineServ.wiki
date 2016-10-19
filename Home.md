@@ -65,3 +65,5 @@ This is the list of all used plugins. Plugin names are conforming the following 
 20.) ***Vault***: A EssentialsX-nek kell a pénz miatt<br />
 21.) ***WorldEdit***: Azt építéshez<br />
 22.) ***WorldGuard***: A építmények levédése miatt
+23.) ***ProtocolSupport***: Visszafele kompatibilítás 1.10.2-höz: https://www.spigotmc.org/resources/protocolsupport.7201/
+24.) ***ViaVersion***: Előrefele kompatibilítás: https://www.spigotmc.org/resources/viaversion.19254/
