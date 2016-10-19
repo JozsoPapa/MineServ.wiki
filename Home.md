@@ -64,6 +64,6 @@ This is the list of all used plugins. Plugin names are conforming the following 
 19.) ***TreeAssist***: A fa kiütés miatt<br />
 20.) ***Vault***: A EssentialsX-nek kell a pénz miatt<br />
 21.) ***WorldEdit***: Azt építéshez<br />
-22.) ***WorldGuard***: A építmények levédése miatt
-23.) ***ProtocolSupport***: Visszafele kompatibilítás 1.10.2-höz: https://www.spigotmc.org/resources/protocolsupport.7201/
+22.) ***WorldGuard***: A építmények levédése miatt<br />
+23.) ***ProtocolSupport***: Visszafele kompatibilítás 1.10.2-höz: https://www.spigotmc.org/resources/protocolsupport.7201/<br />
 24.) ***ViaVersion***: Előrefele kompatibilítás: https://www.spigotmc.org/resources/viaversion.19254/
